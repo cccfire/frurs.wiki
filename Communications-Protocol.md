@@ -1,8 +1,3 @@
-# Communications Protocol
-
-Created: July 3, 2022 6:15 PM
-Last Edited Time: July 7, 2022 9:15 PM
-Type: Technical Spec
 
 # Summary
 
